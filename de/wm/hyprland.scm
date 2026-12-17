@@ -1,9 +1,9 @@
 (define-module (de wm hyprland)
   #:use-module (gnu)
-  #:export (%hyprland-packages
-            %hyprland-services))
+  #:export (%wm-packages
+            %wm-services))
 
-(define %hyprland-packages
+(define %wm-packages
   (list font-awesome
         font-jetbrains-mono-nerd-font
         hyprland
@@ -22,7 +22,7 @@
         xdg-desktop-portal-hyprland
         foot))
 
-(define %hyprland-services
+(define %wm-services
   (list (service polkit-service-type)
         (service bluetooth-service-type)
         (service power-profiles-daemon-service-type)))
